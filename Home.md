@@ -45,4 +45,3 @@ Many thanks to those of you have already made a donation. It is truly appreciate
 
 <h2>&raquo; <a href="http://polyakoff.ucoz.net/publ/quick_start/1-1-0-1">Quick start guide</a></h2>
 
-<p style="display: none">$LAST_NEWS$</p>
