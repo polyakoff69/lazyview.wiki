@@ -26,7 +26,7 @@ THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRES
 
 <h2>Support</h2>
 
-<p style="text-align: justify;">Write to i.polyakoff@inbox.ru, if you have any questions or need support.
+<p style="text-align: justify;">Write to <a href="mailto:i.polyakoff@inbox.ru" >i.polyakoff@inbox.ru</a>, if you have any questions or need support.
 </p>
 <h2>Donation</h2>
 
