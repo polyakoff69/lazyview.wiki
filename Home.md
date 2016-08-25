@@ -24,6 +24,10 @@ The above copyright notice and this permission notice shall be included in all c
 <br />
 THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p>
 
+<h2>Support</h2>
+
+<p style="text-align: justify;">Write to i.polyakoff@inbox.ru, if you have any questions or need support.
+</p>
 <h2>Donation</h2>
 
 <p style="text-align: justify;">The&nbsp;software&nbsp;is free, and I hope that you find it useful. If you&#39;d like to support future development and new product features, please make a donation via PayPal - a secure online banking service.<br />
